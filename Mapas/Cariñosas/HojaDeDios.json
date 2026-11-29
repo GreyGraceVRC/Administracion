@@ -126,128 +126,115 @@
             "Banners1"
         ],
         "custom_indexes": {
-            "2": [
-                "biliustick48",
-                "K I Z T A S",
-                "『ϟsxϟ』ツ",
-                "zulay",
-                "Mаtrix",
-                "WorldDestroyers",
-                "Cerezita_مازوخي",
-                "Suwie",
-                "サイレンス ツ",
-                "Nanadelka",
-                "Aʙᴢᴀʟᴏᴛ Lᴜɴᴀ",
-                "ᴍɪɴᴛʸ",
-                "Sofi-Sticada",
-                "Yolandy",
-                "Tussii",
-                "betoso",
-                "LILITH02",
-                "Clover©®",
-                "Likelyz",
-                "Cerezita_uwu",
-                "hakunamatata93",
-                "JØT₳_M̶B̶",
-                "Arep1ta",
-                "ɴᴇᴘʜᴛᴜɴɪᴇ",
-                "Akino Happy",
-                "メ〆Ɠαƚυx〆メ",
-                "ChitzTNT",
-                "Housimus",
-                "Beelzebub_G59",
-                "Lost K20",
-                "ʟᴇʟᴇ",
-                "Leonardo GG",
-                "ㄥㄖ丫卂ㄥㄒ丫",
-                "ZeroPositivo",
-                "nana ̉",
-                "lace゛",
-                "＋Aquiles_wolff＋",
-                "chato131 eef6",
-                "Agrio",
-                "ᵗʳᵘᵗʰ®",
-                "DaWeboss",
-                "Yasashi Teyko",
-                "ALISSVR",
-                "Boco 119b",
-                "Cecish",
-                "ਨrchives",
-                "ɴxʟɪᴀﾒ",
-                "adri_rxd",
-                "ֆɨʟɛռȶ ǟռɢɛʟ",
-                "Siͥsiͣrͫ",
-                "RonnieLef",
-                "-» ᴋᴏʏᴛᴇʀᴋZ «-",
-                "michiqueen",
-                "~josito~",
-                "Only VR",
-                "KRONOS99",
-                "Mastervairus",
-                "Bonidub",
-                "-DanteDMC-",
-                "orochigamerlol",
-                "Karurus",
-                "H e n a",
-                "JCVARGAS",
-                "Starlight_ary",
-                "kristini",
-                "NekoDarky6666",
-                "MOSTASA",
-                "Its_eustakio_67",
-                "AngelMH",
-                "DaysskiKeios",
-                "Teriyakiuwu",
-                "vMajito",
-                "『UV』",
-                "Ainz22",
-                "D4arklesz",
-                "Gu3r0",
-                "Alezk"
-            ],
-            "13": [
-                "Macetita",
-                "FXSCAR",
-                "ZarettoSSJ",
-                "Fluffy_kiwi",
-                "Rama_el_ligre",
-                "Yamita",
-                "Naim Ulloa",
-                "-Yggdrasil",
-                "Lady Farya",
-                "XionWolf V"
-            ],
-            "15": [
-                "DRACOFTH",
-                "Ｋｏｒｄｅｘ",
-                "77_RxFx",
-                "KhaosX_vr",
-                "Inalca©",
-                "ᴀᴋɪɪ ®",
-                "Lʏɴx",
-                "BYTΞ",
-                "NosyPie7",
-                "FiVveFoxy"
-            ],
             "16": [
                 "JokerStein",
                 "karу"
             ],
-            "3": [
-                "Yukι-Nαgαto"
+            "2": [
+                "Sofi-Sticada",
+                "K I Z T A S",
+                "Mаtrix",
+                "WorldDestroyers",
+                "Suwie",
+                "『ϟsxϟ』ツ",
+                "zulay",
+                "Yolandy",
+                "Aʙᴢᴀʟᴏᴛ Lᴜɴᴀ",
+                "サイレンス ツ",
+                "ᴍɪɴᴛʸ",
+                "Nanadelka",
+                "biliustick48",
+                "Cerezita_مازوخي",
+                "hakunamatata93",
+                "JØT₳_M̶B̶",
+                "ㄥㄖ丫卂ㄥㄒ丫",
+                "adri_rxd",
+                "ֆɨʟɛռȶ ǟռɢɛʟ",
+                "Clover©®",
+                "Likelyz",
+                "Cerezita_uwu",
+                "kristini",
+                "ᵗʳᵘᵗʰ®",
+                "DaWeboss",
+                "Arep1ta",
+                "Mastervairus",
+                "Bonidub",
+                "LILITH02",
+                "ɴᴇᴘʜᴛᴜɴɪᴇ",
+                "Akino Happy",
+                "nana ̉",
+                "lace゛",
+                "KRONOS99",
+                "AngelMH",
+                "DaysskiKeios",
+                "Gu3r0",
+                "Alezk",
+                "Leonardo GG",
+                "JCVARGAS",
+                "Starlight_ary",
+                "Beelzebub_G59",
+                "Lost K20",
+                "Ainz22",
+                "D4arklesz",
+                "ʟᴇʟᴇ",
+                "Boco 119b",
+                "Cecish",
+                "ਨrchives",
+                "ɴxʟɪᴀﾒ",
+                "Teriyakiuwu",
+                "vMajito",
+                "メ〆Ɠαƚυx〆メ",
+                "Tussii",
+                "betoso",
+                "chato131 eef6",
+                "Agrio",
+                "Karurus",
+                "H e n a",
+                "Siͥsiͣrͫ",
+                "michiqueen",
+                "~josito~",
+                "Only VR",
+                "Yasashi Teyko",
+                "ALISSVR",
+                "ChitzTNT",
+                "Housimus",
+                "ZeroPositivo",
+                "NekoDarky6666",
+                "RonnieLef",
+                "-» ᴋᴏʏᴛᴇʀᴋZ «-",
+                "MOSTASA",
+                "Its_eustakio_67",
+                "-DanteDMC-",
+                "orochigamerlol",
+                "『UV』",
+                "＋Aquiles_wolff＋"
             ],
-            "4": [
-                "Ｗarm",
-                "ParzivalOkazaki",
-                "itzkanae",
-                "Ƙυѕт"
+            "13": [
+                "Fluffy_kiwi",
+                "Naim Ulloa",
+                "Rama_el_ligre",
+                "ZarettoSSJ",
+                "Macetita",
+                "-Yggdrasil",
+                "XionWolf V",
+                "Yamita",
+                "Lady Farya",
+                "FXSCAR"
             ],
-            "5": [
-                "Icοn4500",
-                "Caroolx",
-                "Funas",
-                "MithZh",
-                "ღKomisito"
+            "7": [
+                "VenusAlyx"
+            ],
+            "15": [
+                "Ｋｏｒｄｅｘ",
+                "KhaosX_vr",
+                "Lʏɴx",
+                "Inalca©",
+                "DRACOFTH",
+                "FiVveFoxy",
+                "NosyPie7",
+                "77_RxFx",
+                "BYTΞ",
+                "ᴀᴋɪɪ ®"
             ],
             "14": [
                 "GreyGrace"
@@ -256,8 +243,21 @@
                 "Dilu_Yami",
                 "Amurysse"
             ],
-            "7": [
-                "VenusAlyx"
+            "3": [
+                "Yukι-Nαgαto"
+            ],
+            "4": [
+                "ParzivalOkazaki",
+                "Ｗarm",
+                "Ƙυѕт",
+                "itzkanae"
+            ],
+            "5": [
+                "Icοn4500",
+                "Caroolx",
+                "Funas",
+                "MithZh",
+                "ღKomisito"
             ],
             "8": [
                 "NeoDino"
@@ -313,29 +313,34 @@
             "Banners2"
         ],
         "custom_indexes": {
+            "11": [
+                "ＴＯＫＡＹＯ"
+            ],
             "4": [
-                "ঔৣ EvilღRubyঔৣ",
-                "ღᴋᴀᴍɪᴍɪ",
-                "UwUwuitaSaurio",
-                "C̶l̶e̶y̶ ®",
                 "Erill․♥",
                 "Daysi vr",
+                "C̶l̶e̶y̶ ®",
+                "ঔৣ EvilღRubyঔৣ",
+                "UwUwuitaSaurio",
+                "ღᴋᴀᴍɪᴍɪ",
                 "ASTAABOYY99",
                 "Kfe©"
             ],
             "2": [
+                "EL CAWFEE",
                 "Cuervito_",
-                "RAFAOwO",
-                "EL CAWFEE"
-            ],
-            "7": [
-                "KatheKaᴛ"
+                "RAFAOwO"
             ],
             "14": [
                 "MarlonQC"
             ],
-            "11": [
-                "ＴＯＫＡＹＯ"
+            "7": [
+                "KatheKaᴛ"
+            ],
+            "12": [
+                "ᴏnly",
+                "Rugzy",
+                "Kii70"
             ],
             "8": [
                 "Drohel_",
@@ -348,11 +353,6 @@
                 "Lyhnh",
                 "Shira75"
             ],
-            "12": [
-                "ᴏnly",
-                "Rugzy",
-                "Kii70"
-            ],
             "6": [
                 "IG XimenaGtz04"
             ],
@@ -360,14 +360,14 @@
                 "XoX_Ashley_XoX",
                 "TuTioElUrgido"
             ],
+            "9": [
+                "ANA_ARCHY"
+            ],
             "1": [
                 "Akita Neru〆",
                 "mexdope",
                 "KreepBrocoMEX",
                 "lo0Ky"
-            ],
-            "9": [
-                "ANA_ARCHY"
             ]
         }
     },
@@ -412,34 +412,29 @@
             "Banners3"
         ],
         "custom_indexes": {
-            "7": [
-                "GV20",
-                "Pankacero",
-                "kraken4303w",
-                "bxbykumo",
-                "onepiterg"
-            ],
             "15": [
                 "m e o ᴡ"
             ],
             "16": [
                 "ᴡᴏᴏf"
             ],
+            "7": [
+                "onepiterg",
+                "Pankacero",
+                "kraken4303w",
+                "GV20",
+                "bxbykumo"
+            ],
+            "12": [
+                "BebecitaShey",
+                "_MimiPR_",
+                "A_Jive",
+                "Bartchill",
+                "-DAPP-"
+            ],
             "2": [
                 "Renn___",
                 "Luna1610"
-            ],
-            "12": [
-                "_MimiPR_",
-                "-DAPP-",
-                "BebecitaShey",
-                "A_Jive",
-                "Bartchill"
-            ],
-            "6": [
-                "shadow34567az 87cc",
-                "Cira․ 246c",
-                "AnotherPunkShit"
             ],
             "5": [
                 "༒๖ۣۣۜАlex༒",
@@ -448,14 +443,10 @@
                 "fortach0n",
                 "El_jorge_?"
             ],
-            "13": [
-                "Jhony_D"
-            ],
-            "14": [
-                "eiver",
-                "ღMelissha404ღ",
-                "Hailey k20",
-                "LoboNaito"
+            "6": [
+                "shadow34567az 87cc",
+                "Cira․ 246c",
+                "AnotherPunkShit"
             ],
             "4": [
                 "Sansito_s"
@@ -468,64 +459,17 @@
             ],
             "10": [
                 "ʙᴜʙʙʟᴇ-"
+            ],
+            "13": [
+                "Jhony_D"
+            ],
+            "14": [
+                "eiver",
+                "ღMelissha404ღ",
+                "Hailey k20",
+                "LoboNaito"
             ]
         }
-    },
-    {
-        "ranks": [
-            "Friends"
-        ],
-        "users": [
-            "Aʙᴢᴀʟᴏᴛ Lᴜɴᴀ",
-            "Cerezita_مازوخي",
-            "GV20",
-            "K I Z T A S",
-            "Mаtrix",
-            "Nanadelka",
-            "Pankacero",
-            "Sofi-Sticada",
-            "Suwie",
-            "WorldDestroyers",
-            "Yolandy",
-            "biliustick48",
-            "bxbykumo",
-            "kraken4303w",
-            "onepiterg",
-            "zulay",
-            "ᴍɪɴᴛʸ",
-            "『ϟsxϟ』ツ",
-            "サイレンス ツ"
-        ],
-        "groups": [
-            "Friends"
-        ]
-    },
-    {
-        "ranks": [
-            "StaffMenor"
-        ],
-        "users": [
-            "-Yggdrasil",
-            "Amurysse",
-            "Dilu_Yami",
-            "EL CAWFEE",
-            "Fluffy_kiwi",
-            "Lady Farya",
-            "Macetita",
-            "Naim Ulloa",
-            "ParzivalOkazaki",
-            "RAFAOwO",
-            "Rama_el_ligre",
-            "XionWolf V",
-            "Yamita",
-            "ZarettoSSJ",
-            "m e o ᴡ",
-            "ᴡᴏᴏf",
-            "Ｗarm"
-        ],
-        "groups": [
-            "StaffMenor"
-        ]
     },
     {
         "ranks": [
@@ -607,6 +551,62 @@
         ],
         "groups": [
             "DancerGuest"
+        ]
+    },
+    {
+        "ranks": [
+            "Friends"
+        ],
+        "users": [
+            "Aʙᴢᴀʟᴏᴛ Lᴜɴᴀ",
+            "Cerezita_مازوخي",
+            "GV20",
+            "K I Z T A S",
+            "Mаtrix",
+            "Nanadelka",
+            "Pankacero",
+            "Sofi-Sticada",
+            "Suwie",
+            "WorldDestroyers",
+            "Yolandy",
+            "biliustick48",
+            "bxbykumo",
+            "kraken4303w",
+            "onepiterg",
+            "zulay",
+            "ᴍɪɴᴛʸ",
+            "『ϟsxϟ』ツ",
+            "サイレンス ツ"
+        ],
+        "groups": [
+            "Friends"
+        ]
+    },
+    {
+        "ranks": [
+            "StaffMenor"
+        ],
+        "users": [
+            "-Yggdrasil",
+            "Amurysse",
+            "Dilu_Yami",
+            "EL CAWFEE",
+            "Fluffy_kiwi",
+            "Lady Farya",
+            "Macetita",
+            "Naim Ulloa",
+            "ParzivalOkazaki",
+            "RAFAOwO",
+            "Rama_el_ligre",
+            "XionWolf V",
+            "Yamita",
+            "ZarettoSSJ",
+            "m e o ᴡ",
+            "ᴡᴏᴏf",
+            "Ｗarm"
+        ],
+        "groups": [
+            "StaffMenor"
         ]
     },
     {
