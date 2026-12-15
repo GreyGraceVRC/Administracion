@@ -250,13 +250,6 @@
                 "ParzivalOkazaki",
                 "Dilu_Yami"
             ],
-            "5": [
-                "Icοn4500",
-                "Caroolx",
-                "Funas",
-                "MithZh",
-                "ღKomisito"
-            ],
             "2": [
                 "Sofi-Sticada",
                 "WorldDestroyers",
@@ -342,6 +335,13 @@
                 "hakunamatata93",
                 "JØT₳_M̶B̶",
                 "NekoDarky6666"
+            ],
+            "5": [
+                "Icοn4500",
+                "Caroolx",
+                "Funas",
+                "MithZh",
+                "ღKomisito"
             ],
             "14": [
                 "GreyGrace"
@@ -547,29 +547,6 @@
     },
     {
         "ranks": [
-            "StaffMayor"
-        ],
-        "users": [
-            "Cuervito_",
-            "FXSCAR",
-            "GreyGrace",
-            "Icοn4500",
-            "JokerStein",
-            "KatheKaᴛ",
-            "MarlonQC",
-            "Sainthe",
-            "Yukι-Nαgαto",
-            "itzkanae",
-            "karу",
-            "Ƙυѕт",
-            "ᴡᴏᴏf"
-        ],
-        "groups": [
-            "StaffMayor"
-        ]
-    },
-    {
-        "ranks": [
             "Friends"
         ],
         "users": [
@@ -595,6 +572,29 @@
         ],
         "groups": [
             "Friends"
+        ]
+    },
+    {
+        "ranks": [
+            "StaffMayor"
+        ],
+        "users": [
+            "Cuervito_",
+            "FXSCAR",
+            "GreyGrace",
+            "Icοn4500",
+            "JokerStein",
+            "KatheKaᴛ",
+            "MarlonQC",
+            "Sainthe",
+            "Yukι-Nαgαto",
+            "itzkanae",
+            "karу",
+            "Ƙυѕт",
+            "ᴡᴏᴏf"
+        ],
+        "groups": [
+            "StaffMayor"
         ]
     },
     {
