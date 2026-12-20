@@ -39,9 +39,6 @@
             "Banners2"
         ],
         "custom_indexes": {
-            "7": [
-                "KatheKaᴛ"
-            ],
             "4": [
                 "UwUwuitaSaurio",
                 "ᴏʙsᴇssɪᴏɴɴ",
@@ -51,6 +48,9 @@
                 "ঔৣ EvilღRubyঔৣ",
                 "C̶l̶e̶y̶ ®",
                 "Erill․♥"
+            ],
+            "7": [
+                "KatheKaᴛ"
             ],
             "2": [
                 "Cuervito_",
@@ -489,28 +489,6 @@
     },
     {
         "ranks": [
-            "StaffMayor"
-        ],
-        "users": [
-            "Cuervito_",
-            "FXSCAR",
-            "GreyGrace",
-            "Icοn4500",
-            "JokerStein",
-            "KatheKaᴛ",
-            "MarlonQC",
-            "Sainthe",
-            "Yukι-Nαgαto",
-            "karу",
-            "Ƙυѕт",
-            "ᴡᴏᴏf"
-        ],
-        "groups": [
-            "StaffMayor"
-        ]
-    },
-    {
-        "ranks": [
             "DancerGuest"
         ],
         "users": [
@@ -530,6 +508,28 @@
         ],
         "groups": [
             "DancerGuest"
+        ]
+    },
+    {
+        "ranks": [
+            "StaffMayor"
+        ],
+        "users": [
+            "Cuervito_",
+            "FXSCAR",
+            "GreyGrace",
+            "Icοn4500",
+            "JokerStein",
+            "KatheKaᴛ",
+            "MarlonQC",
+            "Sainthe",
+            "Yukι-Nαgαto",
+            "karу",
+            "Ƙυѕт",
+            "ᴡᴏᴏf"
+        ],
+        "groups": [
+            "StaffMayor"
         ]
     },
     {
